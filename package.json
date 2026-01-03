@@ -1,0 +1,40 @@
+{
+  "name": "unified-stake-crash-bot",
+  "version": "1.0.0",
+  "description": "Unified Stake crash prediction bot with all features combined",
+  "main": "bot/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot/index.js",
+    "dev": "node --watch bot/index.js",
+    "build": "pkg . --targets node18-win-x64 --output ./dist/StakeCrashBot.exe --compress GZip"
+  },
+  "pkg": {
+    "assets": [
+      "bot/**/*",
+      "node_modules/**/*",
+      ".env"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ],
+    "outputPath": "dist"
+  },
+  "bin": "bot/index.js",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^16.6.1",
+    "node-telegram-bot-api": "^0.64.0",
+    "playwright": "^1.57.0",
+    "ws": "^8.18.3"
+  },
+  "keywords": [
+    "stake",
+    "crash",
+    "prediction",
+    "bot",
+    "gambling"
+  ],
+  "author": "Unified Bot",
+  "license": "MIT"
+}
